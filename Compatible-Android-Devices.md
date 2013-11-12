@@ -10,6 +10,7 @@ usb-serial-for-android is compatible with many Android devices.  These are the o
 * Samsung Galaxy Tab 10.1 GT-P7510, Android 4.0.4 (reported by Steve C.)
 * Sony Xperia Active and Sony Xperia S, Android 4.0.4 (reported by Troed S.)
 * Sony Xperia Z, Android 4.1.2 (reported by George P.)
+* Lenovo K900 (H-3-01), Android 4.2.1 (reported by George P.)
 * Acer A510 (reported by Jongkyung L. K.)
 
 There are many compatible devices that are not listed, because no one has confirmed them.  To report a new device, please let us know on the discussion list.
