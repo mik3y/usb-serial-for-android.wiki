@@ -6,23 +6,23 @@ Do you want to use usb-serial-for-android from source with your Android project?
 
 ![Step 1](http://i.imgur.com/Ke41Ni6.png)
 
-2. Navigate to `usb-serial-for-android/` and continue.
+**2.** Navigate to `usb-serial-for-android/` and continue.
 
 ![Step 2](http://i.imgur.com/0tQbCQq.png)
 
-3. Ctrl-click on *your app* and select "Properties", then "Build Path".
+**3.** Ctrl-click on *your app* and select "Properties", then "Build Path".
 
-4. In the "Projects" subtab, add "UsbSerialLibrary"
+**4.** In the "Projects" subtab, add "UsbSerialLibrary"
 
 ![Step 4](http://i.imgur.com/FRWeUxM.png)
 
-4. In the "Order and Export" subtab, be sure "UsbSerialLibrary" is **checked**.
+**5.** In the "Order and Export" subtab, be sure "UsbSerialLibrary" is **checked**.
 
-![Step 4](http://i.imgur.com/YQeO8EG.png)
+![Step 5](http://i.imgur.com/YQeO8EG.png)
 
-5. Now click over to "Android" in the left panel, and in the Library section, press **Add**.  Add UsbSerialLibrary.
+**6.** Now click over to "Android" in the left panel, and in the Library section, press **Add**.  Add UsbSerialLibrary.
 
-![Step 4](http://i.imgur.com/tKau1yw.png)
+![Step 6](http://i.imgur.com/tKau1yw.png)
 
 That's it!
 
