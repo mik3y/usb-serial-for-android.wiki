@@ -13,6 +13,7 @@ usb-serial-for-android is compatible with many Android devices.  These are the o
 * Lenovo K900 (H-3-01), Android 4.2.1 (reported by George P.)
 * Acer A510 (reported by Jongkyung L. K.)
 * Asus Padfone2 (reported by Justin Shiao)
+* Samsung Galaxy S4 GT-I9505, Android KitKat 4.4.2 (reported by Gianmarco L.)
 
 There are many compatible devices that are not listed, because no one has confirmed them.  To report a new device, please let us know on the discussion list.
 
