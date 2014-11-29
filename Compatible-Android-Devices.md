@@ -21,4 +21,5 @@ There are many compatible devices that are not listed, because no one has confir
 ## Known Broken Devices
 
 * LG Nexus 4
-  * Disabled by Android since first release because hardware "[cannot support 5V](https://android.googlesource.com/device/lge/mako/+show/f608db225c5ead1c255fd84fa7f5431c2e3b3a72%5E2)".
+
+  The `android.hardware.usb.host` feature has been disabled system-wide because the hardware "[cannot supply 5V](https://android.googlesource.com/device/lge/mako/+/fe9f2793424c61588c093df951733347d0d24df4)".
