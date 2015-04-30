@@ -7,6 +7,7 @@ To add yours to the list, send us a note on our mailing list.
 * [Android Ground Controller](http://diydrones.com/profiles/blogs/android-ground-controller-alpha-release) -- Drone control app.
 * [DSLR Dashboard](https://code.google.com/p/dslrdashboard/) -- DSLR camera control application.
 * [F3Time](https://code.google.com/p/f3ftime/) -- An event timer hardware project.
+* [USB RC for Arduino Detection Response Task (DRT)](http://www.lfe.mw.tum.de/drt-rc) -- Remote control and power (USB) an ArduinoDRT. DRT is a promissing procedure to assess cognitive workload in driver distraction studies.
 
 ## Libraries, Frameworks, and Tools
 
