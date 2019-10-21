@@ -16,3 +16,4 @@ To add yours to the list, send us a note on our mailing list.
 * [Basic4Android](http://basic4ppc.com/forum/additional-libraries-classes-official-updates/24835-usbserial-library-supports-ftdi-arduinos-other-usb-serial-devices.html) -- Rapid application development tool for Android.
 * [Protocoder](http://www.protocoder.org) -- Prototyping environment of creative applications for Android.
 * [cordovarduino](https://github.com/xseignard/cordovarduino) -- Cordova/Phonegap plugin for USB host serial communication from an Android device
+* [jdAlcorn/usb-serial-for-android](https://github.com/jdAlcorn/usb-serial-for-android) -- fork with RawUsb support
