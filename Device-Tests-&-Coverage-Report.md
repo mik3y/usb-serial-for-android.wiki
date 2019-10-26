@@ -1,7 +1,7 @@
 Only a subset of this library can be tested reasonably with unit tests. Mocking the serial converter chips would hardly represent their real behavior, so I decided to use tests on real devices where the device is connected to:
 
 * Android executing [Android instrumented test](https://developer.android.com/training/testing/unit-testing/instrumented-unit-tests)s 
-* Windows/Linux host running a [RFC-2217](https://tools.ietf.org/html/rfc2217) server
+* Windows/Linux host with a real serial port running a [RFC-2217](https://tools.ietf.org/html/rfc2217) server
 
 The instrumented test uses the RFC-2217 server to control the other end of the serial line over Wi-Fi.
 
