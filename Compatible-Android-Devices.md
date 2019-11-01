@@ -19,14 +19,11 @@ usb-serial-for-android is compatible with many Android devices.  These are the o
 * ASUS Zenfone 4 (reported by Kevin Cheng)
 * Nexus 6 (Motorola), Android 7.1.1
 
+There are many compatible devices that are not listed, because no one has confirmed them.
 
-There are many compatible devices that are not listed, because no one has confirmed them.  To report a new device, please let us know on the discussion list.
 
 ## Known Broken Devices
 
-* LG Nexus 4
-
-  The `android.hardware.usb.host` feature has been disabled system-wide because the hardware "[cannot supply 5V](https://android.googlesource.com/device/lge/mako/+/fe9f2793424c61588c093df951733347d0d24df4)".
-
+* LG Nexus 4. The `android.hardware.usb.host` feature has been disabled system-wide because the hardware "[cannot supply 5V](https://android.googlesource.com/device/lge/mako/+/fe9f2793424c61588c093df951733347d0d24df4)".
 * Motorola Moto E
-
+* Samsung S3 Neo, Android 4.4
