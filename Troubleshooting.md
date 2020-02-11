@@ -18,11 +18,6 @@ The library includes a list of USB vendor and device ID's (VID/PID) that are typ
 Non USB-to-Serial devices like mass-storage, mouse, GPC receivers, ... and rarely used USB-to-Serial chips including Hoitek HE2325U and FTDI FT312D are not supported.  
 
 
-## I use one of the supported USB devices, but connection fails
-
-This library is not compatible with very old CH340 chips.
-
-
 ## My device is connected, but I receive no / wrong data
 
 A common issue is wrong baud rate.
