@@ -1,10 +1,10 @@
 ## Applications
 
-* [Kegbot](http://kegbot.org/) -- Beer kegerator controller.
 * [Android Ground Controller](http://diydrones.com/profiles/blogs/android-ground-controller-alpha-release) -- Drone control app.
 * [DSLR Dashboard](https://code.google.com/p/dslrdashboard/) -- DSLR camera control application.
-* [Serial USB Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_usb_terminal) -- a line-oriented terminal / console app.
+* [Kegbot](http://kegbot.org/) -- Beer kegerator controller.
 * [Meshtastic](https://www.meshtastic.org) -- An open-source mesh GPS radio for secure internet free communication.
+* [Serial USB Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_usb_terminal) -- a line-oriented terminal / console app.
 
 ## Libraries, Frameworks, and Tools
 
