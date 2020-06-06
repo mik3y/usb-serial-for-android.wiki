@@ -4,6 +4,7 @@
 * [Android Ground Controller](http://diydrones.com/profiles/blogs/android-ground-controller-alpha-release) -- Drone control app.
 * [DSLR Dashboard](https://code.google.com/p/dslrdashboard/) -- DSLR camera control application.
 * [Serial USB Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_usb_terminal) -- a line-oriented terminal / console app.
+* [Meshtastic](https://www.meshtastic.org) -- An open-source mesh GPS radio for secure internet free communication.
 
 ## Libraries, Frameworks, and Tools
 
