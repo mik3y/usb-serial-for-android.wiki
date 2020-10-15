@@ -137,6 +137,8 @@ Some Features are not supported by all drivers / devices
 |-
 | <code>setParameters</code> with non-standard baud rates || 🟢 || 🟢 || 🟢 for CP2105 <br> 🔴 for CP2102. fallback to unknown baud rate without exception || 🟢 for PL2303HX <br> 🔴 for PL2303TA || 🟢 
 |-
+| set BREAK condition || 🟢 || 🟢  || 🟢 for CP2102, CP2105 first port<br> 🔴 for CP2105 second. fails without exception || 🟢 || 🟢
+|-
 | set/get flow control lines RTS, CTS, DTR, DSR, CD, RI || 🟢 || 🟢 || 🟢 || 🟢 || 🟡 only input lines RTS, DTR
 |-
 | <code>purgeHwBuffers</code> || 🟢 || 🔴 || 🟢 || 🟢 || 🟢
@@ -151,8 +153,6 @@ Some Features are not implemented (yet)
 
 {|
 ! Feature !! Supported
-|-
-| break (send break signal) || 🔴 
 |-
 | flow control (RTS/CTS or DTS/DTR or XON/XOFF based flow control) || 🔴 
 |}
