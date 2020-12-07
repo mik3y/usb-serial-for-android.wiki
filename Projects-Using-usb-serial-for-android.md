@@ -14,4 +14,4 @@
 * [phonk](http://phonk.app) formerly Protocoder -- Prototyping environment of creative applications for Android.
 * [cordovarduino](https://github.com/xseignard/cordovarduino) -- Cordova/Phonegap plugin for USB host serial communication from an Android device
 * [jdAlcorn/usb-serial-for-android](https://github.com/jdAlcorn/usb-serial-for-android) -- fork with RawUsb support
-* [juce_serialport](https://github.com/cpr2323/juce_serialport) -- A [JUCE](https://github.com/juce-framework/JUCE) sub-module allowing serial communication on Windows, Mac, and Android
+* [juce_serialport](https://github.com/cpr2323/juce_serialport) -- A [JUCE](https://github.com/juce-framework/JUCE) module allowing serial communication on Windows, Mac, and Android
