@@ -6,6 +6,7 @@
 * [Meshtastic](https://www.meshtastic.org) -- An open-source mesh GPS radio for secure internet free communication.
 * [Serial USB Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_usb_terminal) -- a line-oriented terminal / console app.
 * [Harry's LapTimer](http://www.gps-laptimer.de) -- Worldwide #1 onboard video and timing app for racers.
+* [ThermoApp](https://thebluewriter.wixsite.com/thermoapp) -- Infrared Temperature sensor with companion Android App.
 
 ## Libraries, Frameworks, and Tools
 
