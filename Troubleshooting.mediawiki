@@ -150,7 +150,7 @@ Some Features are not supported by all drivers / devices
 |-
 | set BREAK condition || 🟢 || 🟢  || 🟢 for CP2102, CP2105 first port<br> 🔴 for CP2105 second port. resends last byte without exception || 🟢 || 🟢
 |-
-| set/get flow control lines RTS, CTS, DTR, DSR, CD, RI || 🟢 || 🟢 || 🟢 || 🟢 || 🟡 only input lines RTS, DTR
+| set/get flow control lines RTS, CTS, DTR, DSR, CD, RI || 🟢 || 🟢 || 🟢 || 🟢 || 🟡 only output lines RTS, DTR
 |-
 | <code>purgeHwBuffers</code> || 🟢 || 🔴 || 🟢 || 🟢 || 🟢
 |-
