@@ -8,6 +8,7 @@
 * [Meshtastic](https://www.meshtastic.org) -- An open-source mesh GPS radio for secure internet free communication
 * [Serial USB Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_usb_terminal) -- a line-oriented terminal / console app
 * [ThermoApp](https://thebluewriter.wixsite.com/thermoapp) -- Infrared Temperature sensor with companion Android App
+* [ELMScan Adapter Validator](https://play.google.com/store/apps/details?id=com.elmscansoft.elmscanadaptervalidator) -- Identification of ELM327 clones and determination of their quality
 
 ## Libraries, Frameworks, and Tools
 
