@@ -1,0 +1,2 @@
+I've use your mik3y and our app can get the data from arduino leonardo via USB. It's OK but I have a problem when I reboot my phone, I can't get the data anymore and the phone get the power from arduino USB as charger. I've tried to reset arduino but it's not OK until I disconnect USB and reconnect again, it'll be OK.
+Please help! 
