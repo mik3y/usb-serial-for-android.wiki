@@ -72,9 +72,9 @@ Create summary __*.xml__ report with gradle task *usb-serial-for-android -> usbS
 
 ## Upload coverage report
 
-Upload coverage reports to [codecov.io](https://codecov.io/gh/mik3y/usb-serial-for-android) using the bash uploader. On Windows execute in ``Git Bash``, e.g.
+Upload coverage reports to [codecov.io](https://codecov.io/gh/mik3y/usb-serial-for-android) using the uploader program. On Windows execute in ``command prompt`` (cmd.exe), e.g.
 
-    cd /c/work/AndroidStudioProjects/usb-serial-for-android
-    ../codecov.sh -t <token> -f usbSerialForAndroid/build/reports/jacoco/jacocoTestReport/jacocoTestReport.xml
+    cd c:\work\AndroidStudioProjects\usb-serial-for-android
+    ..\codecov.exe -t <codecov-token> -f usbSerialForAndroid/build/reports/jacoco/jacocoTestReport/jacocoTestReport.xml
 
 
