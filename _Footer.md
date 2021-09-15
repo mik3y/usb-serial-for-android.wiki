@@ -1,1 +1,0 @@
-Hi there , i am meeting a problem that the size of the data is about 86KB and we didn't separate the data, so i can't receive the data in a properly size. if it's invalid to put such large size data in one-time transfer ?
