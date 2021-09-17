@@ -63,9 +63,11 @@ The bug recommends to add <code>android:directBootAware="true"</code> to your ac
 |-
 | 🟢 || 🟢 || 🔴 || true || Android 11 / Lineage OS
 |-
-| 🟢 || 🔴 || 🔴 || false || Android 11 / Lineage OS <br> Android 8 / Samsung <br> ...
+| 🟢 || 🔴 || 🔴 || false || Android 11 / Lineage OS <br> Android 8 / Samsung <br> ... (*)
 |-
 |}
+
+(*) Some android devices do not show USB devices that were connected over reboot, so you have to reconnect them anyway.
 
 
 == Can I open multiple connections in one application? ==
