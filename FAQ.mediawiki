@@ -28,7 +28,7 @@ A common issue is wrong baud rate.
 Not all drivers / devices support non-standard baud rates. See [[FAQ#Feature Matrix|Feature Matrix]] for details.
 
 
-== I am using an Arduino Uno, Sparkfun Pro Micro, or other Arduino and <code>if (Serial)</code> doesn't work. ==
+== I am using an Arduino Uno, Sparkfun Pro Micro, or other Arduino but <code>Serial.write()</code> does not send data ==
 
 Most Arduinos with CDC driver use the DTR line to determine serial channel readiness.  In your Android code, call <code>setDTR(true);</code>
 
