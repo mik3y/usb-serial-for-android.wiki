@@ -16,7 +16,7 @@
 * [USB Serial Telnet Server](https://github.com/ClusterM/usb-serial-telnet-server) -- App that binds a USB serial converter to a Telnet client
 * [GUI-O:GUI for embedded devices](https://www.gui-o.com/) -- Create and control your GUI using a simple protocol and any microcontroller
 * [Slideshow - Digital Signage app](https://slideshow.digital/) -- Control playback on the screen using commands through a serial port
-* [O Checklist](https://play.google.com/store/apps/details?id=se.tg3.startlist/) --  Tick-off utility for orienteering competitions using a SPORTident station.
+* [O Checklist](https://play.google.com/store/apps/details?id=se.tg3.startlist) --  Tick-off utility for orienteering competitions using a SPORTident station.
 
 ## Libraries, Frameworks, and Tools
 
