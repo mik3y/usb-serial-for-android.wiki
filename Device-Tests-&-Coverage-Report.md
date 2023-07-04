@@ -67,9 +67,9 @@ Test reports are created even if tests fail. Nevertheless you should check that 
 
 ## Create coverage report
 
-Create summary __*.xml__ report with gradle task *usb-serial-for-android -> usbSerialForAndroid -> other -> jacocoTestReport*.
+Create summary ``build/reports/jacoco/jacocoTestReport/jacocoTestReport.xml``  report with gradle task *usb-serial-for-android -> usbSerialForAndroid -> other -> jacocoTestReport*.
 
-This also creates a local __*.html__ report with annotated source code.
+This also creates a ``html`` folder with annotated source code.
 
 ## Upload coverage report
 
