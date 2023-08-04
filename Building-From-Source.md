@@ -1,0 +1,1 @@
+usbSerialExamples/src/main/res/xml/device_filter.xml
