@@ -219,9 +219,9 @@ Some Features are not supported by all drivers / devices
 |-
 | flow control with XON/XOFF characters || 🟢 || n.a. || 🟢 || 🟢  || n.a. 
 |-
-| <code>purgeHwBuffers</code> || 🟢 || 🔴 || 🟢 || 🟢 || 🟢
+| <code>purgeHwBuffers</code> || 🟢 || n.a. || 🟢 || 🟢 || n.a.
 |-
-| multi port devices || 🟢 || n.a. || 🟢 ||n.a. || 🟢
+| multi port devices || 🟢 || n.a. || 🟢 || n.a. || 🟢
 |-
 | device specific methods || <code>get/setLatencyTimer</code> || - || - || - || -
 |}
