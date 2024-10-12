@@ -20,6 +20,7 @@
 * [O Checklist](https://play.google.com/store/apps/details?id=se.tg3.startlist) --  Tick-off utility for orienteering competitions using a SPORTident station.
 * [GBCamera Android Manager](https://github.com/Mraulio/GBCamera-Android-Manager) -- App to extract Game Boy Camera images using GBxCart or Arduino, print to real Game Boy Printer hardware and manage the gallery.
 * [DroidDrone](https://github.com/DroidDrone/DroidDrone) -- App to control the INAV or Betaflight drones over internet.
+* [[WebViewRS485Communication](https://github.com/jordanhsu520/WebViewRS485Communication) -- App to transfer data to the USB serial port.
 
 ## Libraries, Frameworks, and Tools
 
