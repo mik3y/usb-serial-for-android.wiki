@@ -7,7 +7,7 @@ The instrumented test uses the RFC-2217 server to control the other end of the s
 
 # Android Setup
 
-By default the USB port is used for ADB debugging, but ADB can also use Wi-Fi. To enable Wi-Fi you have to enable it in *Android Settings -> Developer options*, connect with USB ADB and enable Wi-Fi with ``adb tcpip 5555``, see more details [here](https://developer.android.com/studio/command-line/adb.html).
+By default the USB port is used for ADB debugging, but ADB can also use Wi-Fi. To enable Wi-Fi you have to enable it in *Android Settings -> Developer options*. Connecting to the device is Android version specific, see more details [here](https://developer.android.com/studio/command-line/adb.html).
 
 # Serial host setup
 
