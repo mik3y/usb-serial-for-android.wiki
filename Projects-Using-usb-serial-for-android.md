@@ -36,3 +36,4 @@ and determination of their quality
 * [juce_serialport](https://github.com/cpr2323/juce_serialport) -- A [JUCE](https://github.com/juce-framework/JUCE) module allowing serial communication on Windows, Mac, and Android
 * [phonk](http://phonk.app) formerly Protocoder -- Prototyping environment of creative applications for Android
 * [flutter_serial_communication](https://github.com/farellsujanto/flutter_serial_communication) -- Flutter library for serial communication
+* [Meshcore-Open](https://github.com/zjs81/meshcore-open) -- An open source Flutter application, that connects to Meshcore Companion Radios!
