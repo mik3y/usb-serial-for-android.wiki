@@ -25,6 +25,7 @@ and determination of their quality
 * [usbSerialTrack](https://github.com/javirs200/usbSerialTrack) -- App to Connect to a ESP32 cronometer [Circuit-timer-with-ESPnow](https://github.com/javirs200/Circuit-timer-with-ESPnow) WIP
 * [Chessconnect](https://chessconnect.de) -- App connecting smart chess boards to popular chess web sites
 * [PIC k150 Programming](https://github.com/Danielk10/PIC-k150-Programing) -- Android application to program PIC microcontrollers directly from your phone using the PIC k150 programmer, based on KITSRUS protocol P018. Compatible with any device implementing this standard protocol.
+* [Meshcore-Open](https://github.com/zjs81/meshcore-open) -- An open source Flutter application, that connects to Meshcore Companion Radios!
 
 ## Libraries, Frameworks, and Tools
 
@@ -36,4 +37,4 @@ and determination of their quality
 * [juce_serialport](https://github.com/cpr2323/juce_serialport) -- A [JUCE](https://github.com/juce-framework/JUCE) module allowing serial communication on Windows, Mac, and Android
 * [phonk](http://phonk.app) formerly Protocoder -- Prototyping environment of creative applications for Android
 * [flutter_serial_communication](https://github.com/farellsujanto/flutter_serial_communication) -- Flutter library for serial communication
-* [Meshcore-Open](https://github.com/zjs81/meshcore-open) -- An open source Flutter application, that connects to Meshcore Companion Radios!
+
