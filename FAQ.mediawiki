@@ -217,11 +217,11 @@ Some Features are not supported by all drivers / devices
 {|
 ! Feature !! FTDI !! CH34x !! CP210x !! PL2303 !! CDC-ACM
 |-
-| <code>setParameters</code> with non-standard baud rates || 🟢 || 🟢 || 🟢 for CP2105 <br> 🔴 for CP2102. fallback to unknown baud rate without exception || 🟢 || 🟢 
+| <code>setParameters</code> with non-standard baud rates || 🟢 || 🟢 || 🟢 for CP2105 <br> 🔴 for CP2102. fallback to unknown baud rate without exception || 🟢 || 🟡 not supported by all devices 
 |-
 | set BREAK condition || 🟢 || 🟢  || 🟢 for CP2102, CP2105 first port<br> 🔴 for CP2105 second port. resends last byte without exception || 🟢 || 🟢
 |-
-| set/get flow control lines RTS, CTS, DTR, DSR, CD, RI || 🟢 || 🟢 || 🟢 || 🟢 || 🟡 only output lines RTS, DTR
+| set/get flow control lines RTS, CTS, DTR, DSR, CD, RI || 🟢 || 🟢 || 🟢 || 🟢 || 🟢 output lines<br>🟡 input lines w/o CTS, state not known after <code>open</code>, only known after first line change, not supported by all devices
 |-
 | flow control with control lines || 🟢 RTS/CTS, DTR/DSR || n.a. || 🟢 RTS/CTS, DTR/DSR || 🟢 RTS/CTS || n.a. 
 |-
