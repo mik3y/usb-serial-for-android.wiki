@@ -223,7 +223,7 @@ Some Features are not supported by all drivers / devices
 |-
 | set/get flow control lines RTS, CTS, DTR, DSR, CD, RI || 🟢 || 🟢 || 🟢 || 🟢 || 🟢 output lines<br>🟡 input lines w/o CTS, state not known after <code>open</code>, only known after first line change, not supported by all devices
 |-
-| flow control with control lines || 🟢 RTS/CTS, DTR/DSR || n.a. || 🟢 RTS/CTS, DTR/DSR || 🟢 RTS/CTS || n.a. 
+| flow control with control lines || 🟢 RTS/CTS, DTR/DSR || 🟡CTS but no RTS || 🟢 RTS/CTS, DTR/DSR || 🟢 RTS/CTS || n.a. 
 |-
 | flow control with XON/XOFF characters || 🟢 || n.a. || 🟢 || 🟢  || n.a. 
 |-
